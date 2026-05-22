@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Riya Sharma",
+    "email": "riya@example.com",
+    "password": "riya123",
+    "phone": "+91 98765 43210",
+    "address": "Viman Nagar, Pune",
+    "role": "customer"
+  },
+  {
+    "id": 2,
+    "name": "Aarav Mehta",
+    "email": "aarav@example.com",
+    "password": "aarav123",
+    "phone": "+91 91234 56780",
+    "address": "Indiranagar, Bengaluru",
+    "role": "customer"
+  },
+  {
+    "id": 3,
+    "name": "Neha Kapoor",
+    "email": "neha@example.com",
+    "password": "neha123",
+    "phone": "+91 99887 76655",
+    "address": "Andheri West, Mumbai",
+    "role": "customer"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "slide-1",
+    "label": "Summer 2026",
+    "title": "Clothing that moves from weekday to weekend",
+    "description": "A fashion-forward storefront for kids, women, and gents with an admin-panel-ready visual system.",
+    "alt": "Models wearing casual fashion clothing",
+    "image": "https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=1800&q=80"
+  },
+  {
+    "id": "slide-2",
+    "label": "Kids edit",
+    "title": "Soft fits, bright details, parent-friendly prices",
+    "description": "Create category, size, color, slider, order, and customer management around this same visual language.",
+    "alt": "Children clothing hanging on a rack",
+    "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1800&q=80"
+  },
+  {
+    "id": "slide-3",
+    "label": "Premium essentials",
+    "title": "Inspired by modern fashion marketplaces",
+    "description": "Clean product cards, strong imagery, compact navigation, and a checkout login flow.",
+    "alt": "Fashion store clothing display",
+    "image": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1800&q=80"
+  }
+]

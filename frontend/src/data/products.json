@@ -1,0 +1,182 @@
+[
+  {
+    "id": 101,
+    "name": "Relaxed Cotton Oxford Shirt",
+    "category": "Gents",
+    "price": 1899,
+    "rating": 4.7,
+    "badge": "Bestseller",
+    "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 102,
+    "name": "Tailored Black Denim Jacket",
+    "category": "Women",
+    "price": 2799,
+    "rating": 4.8,
+    "badge": "New",
+    "image": "https://images.unsplash.com/photo-1543076447-215ad9ba6923?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 103,
+    "name": "Playday Colorblock Hoodie",
+    "category": "Kids",
+    "price": 1299,
+    "rating": 4.6,
+    "badge": "Soft",
+    "image": "https://images.unsplash.com/photo-1503919545889-aef636e10ad4?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 104,
+    "name": "Minimal Logo Crew Neck Tee",
+    "category": "Gents",
+    "price": 899,
+    "rating": 4.5,
+    "badge": "Essential",
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 105,
+    "name": "Pleated Everyday Midi Dress",
+    "category": "Women",
+    "price": 2499,
+    "rating": 4.9,
+    "badge": "Trending",
+    "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 106,
+    "name": "Tiny Trekker Denim Dungaree",
+    "category": "Kids",
+    "price": 1599,
+    "rating": 4.4,
+    "badge": "Durable",
+    "image": "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 107,
+    "name": "Linen Resort Co-ord Set",
+    "category": "Women",
+    "price": 3199,
+    "rating": 4.7,
+    "badge": "Limited",
+    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 108,
+    "name": "Slim Tapered Chino Pants",
+    "category": "Gents",
+    "price": 1999,
+    "rating": 4.6,
+    "badge": "Classic",
+    "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 109,
+    "name": "Premium Suede Overshirt",
+    "category": "Gents",
+    "price": 3499,
+    "rating": 4.8,
+    "badge": "New",
+    "image": "https://images.unsplash.com/photo-1516826957135-700dedea698c?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 110,
+    "name": "Textured Knit Polo",
+    "category": "Gents",
+    "price": 2199,
+    "rating": 4.5,
+    "badge": "Premium",
+    "image": "https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 111,
+    "name": "Structured Wool Blend Coat",
+    "category": "Gents",
+    "price": 4999,
+    "rating": 4.9,
+    "badge": "Limited",
+    "image": "https://images.unsplash.com/photo-1507680434567-5739c80be1ac?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 112,
+    "name": "Neutral Cargo Utility Jacket",
+    "category": "Gents",
+    "price": 2899,
+    "rating": 4.4,
+    "badge": "Utility",
+    "image": "https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 113,
+    "name": "Satin Evening Slip Dress",
+    "category": "Women",
+    "price": 3599,
+    "rating": 4.8,
+    "badge": "New",
+    "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 114,
+    "name": "Soft Tailored Blazer",
+    "category": "Women",
+    "price": 4299,
+    "rating": 4.7,
+    "badge": "Premium",
+    "image": "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 115,
+    "name": "Ribbed Lounge Co-ord",
+    "category": "Women",
+    "price": 2699,
+    "rating": 4.6,
+    "badge": "Comfort",
+    "image": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 116,
+    "name": "High Rise Wide Leg Denim",
+    "category": "Women",
+    "price": 2399,
+    "rating": 4.5,
+    "badge": "Classic",
+    "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 117,
+    "name": "Kids Quilted Puffer Vest",
+    "category": "Kids",
+    "price": 1899,
+    "rating": 4.7,
+    "badge": "Warm",
+    "image": "https://images.unsplash.com/photo-1519340241574-2cec6aef0c01?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 118,
+    "name": "Little Explorer Cargo Set",
+    "category": "Kids",
+    "price": 1799,
+    "rating": 4.6,
+    "badge": "New",
+    "image": "https://images.unsplash.com/photo-1522771930-78848d9293e8?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 119,
+    "name": "Organic Cotton Graphic Tee",
+    "category": "Kids",
+    "price": 799,
+    "rating": 4.5,
+    "badge": "Organic",
+    "image": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 120,
+    "name": "Mini Linen Shirt Set",
+    "category": "Kids",
+    "price": 1499,
+    "rating": 4.4,
+    "badge": "Soft",
+    "image": "https://images.unsplash.com/photo-1514090458221-65bb69cf63e6?auto=format&fit=crop&w=900&q=80"
+  }
+]
